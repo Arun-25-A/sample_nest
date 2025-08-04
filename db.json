@@ -1,0 +1,10 @@
+[
+    { 
+        "id": 1, 
+        "name": "Arun", 
+        "phoneNumber": "9476476682",
+        "age": 25,
+        "city": "Chennai one", 
+        "food": "curd"
+    }
+]
